@@ -1,0 +1,86 @@
+body {
+    background-color: #e0e0e0;
+    font-family: "Nunito", sans-serif;
+}
+
+body::-webkit-scrollbar {
+  display: none; /* Oculta visualmente la barra de desplazamiento en Chrome, Safari, etc. */
+}
+
+
+.blurb h2 {
+    color: #212121;
+    font-weight: 100;
+    font-size: 2.5rem;
+}
+
+.blurb p {
+    color: #757575;
+    font-weight: 100;
+    font-size: 1.125rem;
+    line-height: 2;
+}
+
+.content {
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+#mainNavbar {
+    font-size: 1.5rem;
+    font-weight: 100;
+}
+
+#mainNavbar .nav-link {
+    color: white;
+}
+
+#mainNavbar .nav-link:hover {
+    color: #212121;
+}
+
+
+#mainNavbar .navbar-brand {
+    color: #212121;
+    font-size: 1.5rem;
+}
+
+#headingGroup span {
+    color: #212121;
+}
+
+#headingGroup h1 {
+    font-weight: 100;
+    font-size: 3.2rem;
+}
+
+.navbar.scrolled {
+    background: #bdbdbd;
+    transition: background 500ms;
+}
+
+@media (max-width: 1500px) {
+    #headingGroup h1 {
+        font-weight: 100;
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 1090px) {
+    #headingGroup h1 {
+        font-size: 2.5rem;
+    }
+}
+
+#icono {
+    font-size: 40px;
+    color: white;
+}
+
+
+.img-estandar {
+  height: 755px;      /* Define una altura fija para todas las imágenes */
+  object-fit: cover;  /* Ajusta la imagen para cubrir el área sin deformarse, recortando si es necesario */
+  width: 100%;        /* Asegura que ocupe todo el ancho de su columna */
+}
+
